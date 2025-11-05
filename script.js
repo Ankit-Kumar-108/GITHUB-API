@@ -112,4 +112,5 @@ Submit.addEventListener('click', () => {
 
         apiData.send()
     }
+    Git.value = ""
 })
