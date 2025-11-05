@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Github API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div>
+        <div class="profile" id="profile" style="margin-bottom: 20px;">
+            <b style="color: white;">GITHUB FETCHER</b >
+                <div class="text"><p style="color: white;word-wrap: break-word;position:relative;top: 100px;width: 270px;text-align: center;margin-left: 15px;"> Enter your GitHub Username to Fetch in Your Info</p>
+                </div>
+        </div>
+        <div class="enter" id="enter">
+            <input type="url" name="git" id="git" placeholder="ENTER GITHUB USERNAME ">
+            <button type="submit" id="submit">SEARCH</button>
+        </div>
+        </div>
+        <div class="details" id="details">
+            <div class="name" id="name"> <p></p></div>
+            <div class="username" id="username"></div>
+            <div class="bio" id="bio"><p></p></div>
+            <div class="location" id="location"></div>
+            <div class="e-mail" id="e-mail"></div>
+            <div class="repo" id="repo"></div> 
+            <div class="followers" id="followers"></div>
+            <div class="created" id="created"></div>
+            <button type="reset" class="reset" id="reset">RESET</button>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

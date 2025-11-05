@@ -1,0 +1,328 @@
+body{
+    padding: 0;
+    margin: 0;
+    /* width: 100vw; */
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    font-family: sans-serif;
+}
+
+:root{ 
+    --value1: #5d60606e;
+    --value2: rgba(255, 255, 255, 0.7);
+    --value3: rgba(38, 35, 35, 0.651);
+    --shadow1: white 0px 2px 20px;
+}
+
+.card{
+width: 60%;
+height: 550px;
+background-color: #4e51515e;
+display: flex;
+justify-content: center;
+align-items: center;
+/* flex-direction: column; */
+gap: 20px;
+border-radius: 30px;
+padding: 20px;
+}
+
+.profile{
+ width: 300px;
+ height: 300px;
+ border-radius: 50%;
+ overflow: hidden;
+ background-color: #565555;
+ box-shadow: var(--shadow1);
+}
+
+.profile b {
+    position: relative;
+    left: 28%;
+    top: 20%;
+}
+
+.profile img{
+    /* width: 100%; */
+    height: 100%;
+    object-fit: contain;
+    overflow: hidden;
+}
+
+.enter{
+    height: 100px;
+    width: 100%;
+    /* background-color: rgb(10, 222, 255); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#git{
+    width: 100%;
+    height: 30px;
+    border: solid rgba(255, 255, 255, 0.2);
+    background-color:var(--value1);
+    border-radius: 10px;
+    text-align: center;
+    color: white;
+     
+}
+
+#git::placeholder{
+    color: rgba(255, 255, 255, 0.700);
+    /* font-weight: bold; */
+    font-size: 15px;
+    
+}
+
+.enter button{
+    height: 40px;
+    width: 100px;
+    background-color: var(--value3);
+    border-radius: 10px;
+    /* font-weight: bold; */
+    color: var(--value2);
+}
+
+.enter button:hover{
+    box-shadow:var(--shadow1);
+    transition: 0.3s;
+
+}
+.details{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    height: 550px;
+
+}
+
+.name{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgb(255, 255, 255, 0.20);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.username{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.245);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.bio{
+    width: 100%;
+    height: auto;
+    word-wrap: break-word;
+    /* white-space: nor; */
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.225);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.location{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.282);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.e-mail{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.21);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.repo{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.205);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.followers{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.21);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.created{
+    width: 100%;
+    height: 40px;
+    background-color: var(--value1);
+    border: solid rgba(255, 255, 255, 0.23);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    color: var(--value2);
+    /* font-weight: 600; */
+    
+    
+}
+
+.reset{
+    width: 100px;
+    height: 40px;
+    background-color: var(--value3);
+    border-radius: 10px;
+    color: var(--value2);
+}
+
+.reset:hover{
+    box-shadow:var(--shadow1);
+    transition: 0.3s;
+}
+
+.name p{
+    opacity: 0.5;
+
+   
+    
+}
+
+.username p{
+    opacity: 0.5;
+
+   
+    
+}
+
+.bio p{
+    opacity: 0.5;
+
+   
+    
+}
+
+.location p{
+    opacity: 0.5;
+
+   
+    
+}
+
+.e-mail p{
+    opacity: 0.5;
+
+   
+    
+    
+}
+
+.repo p{
+    opacity: 0.5;
+
+   
+    
+    
+}
+
+.followers p{
+    opacity: 0.5;
+
+    
+    
+}
+
+.created p{
+    opacity: 0.5;
+
+    
+    
+    
+}
+
+
+@media (width<= 800px) {
+    body{
+        height: 100%;
+    }
+    .card{
+        margin-top: 20px;
+        margin-bottom: 20px;
+        width: 85%;
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+    }
+    .details{
+        width: 70%;
+    }
+}
